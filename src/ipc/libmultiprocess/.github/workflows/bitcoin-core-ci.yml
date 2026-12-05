@@ -76,13 +76,13 @@ jobs:
 
     steps:
       - name: Checkout Bitcoin Core
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: ${{ env.BITCOIN_REPO }}
           fetch-depth: 1
 
       - name: Checkout libmultiprocess
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           path: _libmultiprocess
 
@@ -192,13 +192,13 @@ jobs:
 
     steps:
       - name: Checkout Bitcoin Core
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: ${{ env.BITCOIN_REPO }}
           fetch-depth: 1
 
       - name: Checkout libmultiprocess
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           path: _libmultiprocess
 
@@ -213,7 +213,7 @@ jobs:
 
       - name: Restore instrumented libc++ cache
         id: libcxx-cache
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ${{ env.LIBCXX_DIR }}
           key: libcxx-Thread-llvmorg-${{ env.LLVM_VERSION }}.1.0
